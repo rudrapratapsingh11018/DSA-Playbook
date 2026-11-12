@@ -551,20 +551,20 @@ using namespace std;
 // }
 
 
-int main() {
+// int main() {
 
-  queue<string> complaints ;
-  complaints.push("Server Overlaod / Busy !!");
-
-
-  set<int> uniqueID = { 11018, 10287, 10138, 11072, 10287};
+//   queue<string> complaints ;
+//   complaints.push("Server Overlaod / Busy !!");
 
 
-  map<int , string> customerDB;
-  customerDB[10287] = "Vishal Malviya";
+//   set<int> uniqueID = { 11018, 10287, 10138, 11072, 10287};
 
-  cout<<"Handling Compaints:"<<complaints.front() <<endl;//FIFO
-  cout<<"Total unique IDs :"<<uniqueID.size()<<endl;
-  cout<<"customer 10287 :"<<customerDB[10287]<<endl;
-return 0;
-}
+
+//   map<int , string> customerDB;
+//   customerDB[10287] = "Vishal Malviya";
+
+//   cout<<"Handling Compaints:"<<complaints.front() <<endl;//FIFO
+//   cout<<"Total unique IDs :"<<uniqueID.size()<<endl;
+//   cout<<"customer 10287 :"<<customerDB[10287]<<endl;
+// return 0;
+// }
