@@ -1,3 +1,87 @@
-<iframe width="560" height="315"
-  src="https://www.youtube.com/embed/bhopalTour1"
-  title="Campus tour on YouTube" allowfullscreen></iframe>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Display & Visibility Demo</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 24px;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    h2 {
+      margin-top: 32px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 4px;
+    }
+
+    /* --- PART 1: inline vs inline-block vs block --- */
+    .demo-box span {
+      width: 120px;
+      height: 40px;
+      background-color: #dbeafe;
+      border: 2px solid #2563eb;
+      padding: 2px 6px;
+    }
+
+    /* Default <span> is display: inline (ignores width & height) */
+    .ib {
+      display: inline-block; /* Stays on line, respects width & height */
+    }
+
+    .bl {
+      display: block;        /* Forces new line, respects width & height */
+    }
+
+    /* --- PART 2: display: none vs visibility: hidden --- */
+    ul {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 12px 32px;
+      width: 240px;
+    }
+
+    li {
+      background-color: #fef9c3;
+      margin: 4px 0;
+      padding: 2px 6px;
+    }
+
+    .gone {
+      display: none;         /* Completely removed; no space reserved */
+    }
+
+    .ghost {
+      visibility: hidden;    /* Invisible, but keeps its empty space */
+    }
+  </style>
+</head>
+<body>
+
+  <h2>1. inline vs. inline-block vs. block</h2>
+  <div class="demo-box">
+    <p>An <span>inline</span> span ignores its width and height.</p>
+    <p>An <span class="ib">inline-block</span> one keeps it on the same line.</p>
+    <p>A <span class="bl">block</span> takes a full new line.</p>
+  </div>
+
+  <h2>2. display: none vs. visibility: hidden</h2>
+
+  <h3>display: none (Middle item is removed, list closes up)</h3>
+  <ul>
+    <li>Hackathon</li>
+    <li class="gone">Coding Contest (Hidden with display: none)</li>
+    <li>Web workshop</li>
+  </ul>
+
+  <h3>visibility: hidden (Middle item is invisible, blank gap stays)</h3>
+  <ul>
+    <li>Hackathon</li>
+    <li class="ghost">Coding Contest (Hidden with visibility: hidden)</li>
+    <li>Web workshop</li>
+  </ul>
+
+</body>
+</html>
